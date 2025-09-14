@@ -93,6 +93,7 @@ Current balance is $45
 *  Implement jackpots or bonus rounds
 *  Save game progress between runs
 *  Allow custom symbol values and probabilities
+*  Implement UPI system to add/withdraw tokens
 
 ---
 
