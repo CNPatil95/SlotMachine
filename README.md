@@ -1,22 +1,22 @@
-# 🎰 Python Slot Machine Game
+# Python Slot Machine Game 🎰
 
 A fun **command-line Slot Machine** written in Python.
 Deposit money, choose your bets, spin the reels, and see if luck is on your side!
 
 ---
 
-## ✨ Features
+##  Features
 
-✅ Deposit custom amounts to start playing
-✅ Bet on **1 to 3 lines**
-✅ Adjustable bet amounts (Min: \$0, Max: \$100 per line)
-✅ Randomized slot spins with weighted symbol probabilities
-✅ Automatic winnings calculation
-✅ Displays winning lines and balance updates in real time
+ Deposit custom amounts to start playing
+ Bet on **1 to 3 lines**
+ Adjustable bet amounts (Min: \$0, Max: \$100 per line)
+ Randomized slot spins with weighted symbol probabilities
+ Automatic winnings calculation
+ Displays winning lines and balance updates in real time
 
 ---
 
-## 🎮 How to Play
+## How to Play 🎮
 
 1. **Deposit Money** 💰
    Start by entering the amount you want to play with.
@@ -35,7 +35,7 @@ Deposit money, choose your bets, spin the reels, and see if luck is on your side
 
 ---
 
-## 📜 Rules
+## Rules 📜
 
 | Symbol | Frequency 🎲 | Value 💵 |
 | ------ | ------------ | -------- |
@@ -50,7 +50,7 @@ Deposit money, choose your bets, spin the reels, and see if luck is on your side
 
 ---
 
-## 🚀 Installation & Run
+## Installation & Run 🚀
 
 Make sure you have **Python 3** installed.
 
@@ -67,7 +67,7 @@ python main.py
 
 ---
 
-## 🖥 Example Gameplay
+## Example Gameplay 🖥
 
 ```
 What would you like to deposit? $50
@@ -87,12 +87,12 @@ Current balance is $45
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements 🔮
 
-* 🎨 Add colors for a better CLI experience
-* 🎁 Implement jackpots or bonus rounds
-* 💾 Save game progress between runs
-* ⚙️ Allow custom symbol values and probabilities
+*  Add colors for a better CLI experience
+*  Implement jackpots or bonus rounds
+*  Save game progress between runs
+*  Allow custom symbol values and probabilities
 
 ---
 
